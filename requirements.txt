@@ -1,0 +1,2 @@
+scrapy>=2.6.0
+dateparser>=1.2.0
